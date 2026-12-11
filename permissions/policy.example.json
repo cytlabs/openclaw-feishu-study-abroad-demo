@@ -1,0 +1,18 @@
+{
+  "workspace_root": "..",
+  "identity_mapping": {
+    "REPLACE_WITH_VERIFIED_FEISHU_OPEN_ID": "advisor-a"
+  },
+  "roles": {
+    "advisor-a": {
+      "allow": [
+        "knowledge/company/**",
+        "knowledge/students/advisor-a/**"
+      ],
+      "deny": [
+        "knowledge/students/restricted/**"
+      ]
+    }
+  },
+  "default_deny": true
+}
