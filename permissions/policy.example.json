@@ -1,6 +1,8 @@
 {
+  "_note": "advisor-a is only a local demo identity for the CLI example. Replace it with the verified Feishu Open ID before any channel integration.",
   "workspace_root": "..",
   "identity_mapping": {
+    "advisor-a": "advisor-a",
     "REPLACE_WITH_VERIFIED_FEISHU_OPEN_ID": "advisor-a"
   },
   "roles": {
